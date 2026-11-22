@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopEasy - Checkout</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen">
+
+  <!-- Navbar -->
+  <nav class="bg-blue-600 text-white px-6 py-4 flex justify-between items-center">
+    <a href="index.html" class="text-2xl font-bold">ShopEasy</a>
+    <div class="flex gap-4 items-center">
+      <a href="/" class="hover:underline">Home</a>
+      <a href="/cart" class="hover:underline">🛒 Cart (<span id="cart-count">0</span>)</a>
+    </div>
+  </nav>
+
+  <div class="max-w-2xl mx-auto px-4 py-10">
+    <h2 class="text-2xl font-bold mb-6 text-gray-700">Checkout</h2>
+
+    <div class="bg-white p-6 rounded shadow mb-6">
+      <h3 class="text-lg font-semibold mb-4 text-gray-600">Order Summary</h3>
+      <div id="checkout-items"></div>
+      <p class="text-xl font-bold mt-4 text-gray-700">Total: $<span id="checkout-total">0</span></p>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow">
+      <h3 class="text-lg font-semibold mb-4 text-gray-600">Your Details</h3>
+      <p class="text-gray-600 mb-4">Logged in as: <span id="user-name" class="font-bold"></span></p>
+      <button onclick="placeOrder()" class="w-full bg-green-600 text-white py-3 rounded text-lg hover:bg-green-700">
+        Place Order
+      </button>
+      <p id="order-msg" class="mt-4 text-center text-green-600 font-semibold hidden"></p>
+      <p id="order-error" class="mt-4 text-center text-red-500 font-semibold hidden"></p>
+    </div>
+  </div>
+
+  <script src="/static/assets/js/cart.js"></script>
+  <script src="/static/assets/js/checkout.js"></script>
+</body>
+</html>
